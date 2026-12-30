@@ -36,7 +36,7 @@ Here are some ideas to get you started:
 ## 🎓 Education
 
 **Sookmyung Women's University**
-*Computer Science & Big Data (Dual Degree) | 2022.03 - Present*
+*Computer Science & Big Data (Dual Degree) | 2022.03 - 2027.02*
 
 **Johannes Gutenberg University Mainz**
 *Visiting Student 🇩🇪 | 2025.04 - 2025.08*
